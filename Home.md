@@ -1,2 +1,6 @@
 # Welcome to the Bubble Incremental Wiki!
-_**[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**_
+Wiki for everything Bubble Incremental!
+This wiki is updated for **[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**
+
+## In-game Content
+* **[[List of Buffs]]**

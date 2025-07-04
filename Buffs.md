@@ -18,7 +18,7 @@ Event Buffs are Buffs that are usually triggered by another Buff, they can eithe
 Special Buffs are... well, special! These only appear during a specific moment, an example of a Special Buff would be the [Weather Cycle](#weather-event).
 
 
-## List of Buffs
+## Bubble Buffs
 So, now that you know the existing Buff Types, here's the list of the currently existing Buffs:
 
 ### Bubble

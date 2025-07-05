@@ -5,7 +5,7 @@
 
 ## 📚 Game Guide
 - 🫧 [[Bubbles]]
-- ⏱️ [[Clicking]]
+- 👆 [[Clicking]]
 - 🧪 [[Buffs]]
 - 🛠️ [[Items]]
 - 🧱 [[Upgrades]]

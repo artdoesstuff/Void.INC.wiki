@@ -82,8 +82,8 @@ Some achievements are marked `isHidden = true`:
 
 ## 🔗 Related Pages
 
-- 📦 [[Items]] – Full list of production upgrades  
+- 🧼 [[Items]] – Full list of production upgrades  
 - 🧱 [[Milestones]] – Threshold-based upgrades that multiply item BPS  
 - 🛠️ [[Upgrades]] – Global and milestone-triggered upgrades  
 - 🧪 [[Buffs]] – Clickable powerups that grant temporary bonuses  
-- ⏱️ [[Bubbles]] – Core gameplay loop and BPS system
+- 🫧 [[Bubbles]] – Core gameplay loop and BPS system

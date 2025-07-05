@@ -6,7 +6,7 @@ Items are your main source of **passive Bubbles** in *Bubble Incremental*. Each 
 
 ## 📦 Item Overview
 
-Below is a complete list of items currently available in **v1.2.5-Beta**, sorted by tier. All values shown are base values (before upgrades, buffs, or milestones).
+Below is a complete list of items currently available in **[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**, sorted by tier. All values shown are base values (before upgrades, buffs, or milestones).
 
 | 🏷️ Item Name         | 💰 Base Cost     | ⚙️ Production (BPS) | 🔓 Unlock At    |
 |----------------------|------------------|---------------------|------------------|

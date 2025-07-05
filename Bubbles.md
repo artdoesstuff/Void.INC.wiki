@@ -65,10 +65,9 @@ You’ll spend Bubbles often — wisely investing in upgrades early will massive
 
 ## 🎯 Strategy Tips
 
-- Aim to increase both **click value** and **passive BPS** — balancing both gives optimal growth.
 - Use buffs like **Bubble Frenzy** during high production times to multiply earnings.
 - Always aim for the next **Milestone** — the production boost is usually worth the cost.
-- Watch for **Global Bubbles** or **Event Buffs** that appear — clicking them quickly can massively boost your production for a short time.
+- Watch for **Buffs** that appear — clicking them quickly can massively boost your production for a short time.
 
 ---
 

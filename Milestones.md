@@ -70,7 +70,7 @@ These items support milestone upgrades:
 
 ## 🔗 Related Pages
 
-- 📦 [[Items]] – Full item list and production values  
+- 🧼 [[Items]] – Full item list and production values  
 - 🛠️ [[Upgrades]] – Special and milestone-triggered upgrades  
 - 🏆 [[Achievements]] – Passive unlocks that don’t require purchase  
-- ⏱️ [[Bubbles]] – Learn how BPS scales with upgrades and milestones
+- 🫧 [[Bubbles]] – Learn how BPS scales with upgrades and milestones

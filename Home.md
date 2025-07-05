@@ -16,7 +16,8 @@ _Last updated: July 2025_
 
 ### 🧪 Systems & Features
 - [[Buffs]] – Buff types and temporary bonuses
-- [[Upgrades]] – Items, milestones, and click multipliers
+- [[Items]] - Items to boost your production
+- [[Upgrades]] – Milestones, multiplicative, and special upgrades
 
 ### 🏆 Goals & Rewards
 - [[Achievements]] – All unlockable achievements and progress

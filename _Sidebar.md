@@ -7,9 +7,9 @@
 - 🫧 [[Bubbles]]
 - 👆 [[Clicking]]
 - 🧪 [[Buffs]]
-- 🛠️ [[Items]]
-- 🧱 [[Upgrades]]
-- 🎯 [[Milestones]]
+- 🧼 [[Items]]
+- 🛠️ [[Upgrades]]
+- 🧱 [[Milestones]]
 - 🏆 [[Achievements]]
 
 ---

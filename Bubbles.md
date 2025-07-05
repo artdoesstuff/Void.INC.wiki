@@ -57,7 +57,7 @@ Bubbles are used to:
 - Purchase [[Items]] and [[Upgrades]]
 - Unlock [[Milestones]]
 - Progress through [[Achievements]]
-- Trigger special events or buffs (in some future mechanics)
+- Trigger [[Buffs]]
 
 You’ll spend Bubbles often — wisely investing in upgrades early will massively increase your BPS over time.
 

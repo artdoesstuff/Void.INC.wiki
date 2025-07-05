@@ -44,4 +44,4 @@ Each item unlocks powerful **milestone bonuses** at the following amounts owned:
 - 📄 [[Upgrades]] – Enhance item and click efficiency  
 - 🧱 [[Milestones]] – Progress requirements for many upgrades  
 - 🧪 [[Buffs]] – Temporary boosts that multiply upgrade effects  
-- ⏱️ [[Bubbles]] – Understand how BPS scales and multiplies
+- 🫧 [[Bubbles]] – Understand how BPS scales and multiplies

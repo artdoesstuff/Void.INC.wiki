@@ -38,3 +38,10 @@ Below is a complete list of items currently available in **[v1.2.5-Beta](https:/
 Each item unlocks powerful **milestone bonuses** at the following amounts owned:<br>
 10, 25, 50, 75, 100, 150, 200, 250
 > Each milestone increases the item's production by **×1.8**, stacking multiplicatively.
+
+## 🔗 Related Wiki Pages
+
+- 📄 [[Upgrades]] – Enhance item and click efficiency  
+- 🧱 [[Milestones]] – Progress requirements for many upgrades  
+- 🧪 [[Buffs]] – Temporary boosts that multiply upgrade effects  
+- ⏱️ [[Bubbles]] – Understand how BPS scales and multiplies

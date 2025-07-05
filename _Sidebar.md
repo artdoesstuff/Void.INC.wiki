@@ -12,8 +12,6 @@
 - 🧱 [[Milestones]]
 - 🏆 [[Achievements]]
 
----
-
 ## 🔗 Project
 - 🌐 [GitHub Repo](https://github.com/artisdoingstuff/Bubble-Incremental)
 - 📝 [Changelog](https://github.com/artisdoingstuff/Bubble-Incremental/releases)

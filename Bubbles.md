@@ -26,7 +26,7 @@ Bubble production is affected by:
 - **[[Buffs]]** – Temporary multipliers or additive effects
 - **[[Milestones]]** – Provide powerful multipliers at threshold values
 - **[[Upgrades]]** – Improve both click and passive generation
-- **[[Achievements]]** – Some grant hidden production bonuses
+- **[[Achievements]]** – Some grant perks that boosts BPS
 
 ---
 
@@ -44,7 +44,7 @@ BPS is calculated using the following:
 - **Achievement bonuses**, if applicable
 
 Example:
-Base Production × Upgrade Multipliers × Buff Multiplier × Milestone Multiplier = BPS
+Base Production × Upgrade Multipliers × Buff Multiplier × Milestone Multiplier × Achievement Perks = BPS
 
 > Clicking does not count toward BPS — it’s a separate burst of bubbles.
 

@@ -12,7 +12,7 @@ _Last updated: July 2025_
 
 ### 🎮 Core Gameplay
 - [[Bubbles]] – Learn how bubbles are generated and used
-- [[Clicking]] – Manual clicks vs automation
+- [[Clicking]] – Manual clicks along with buffs
 
 ### 🧪 Systems & Features
 - [[Buffs]] – Temporary bonuses and global bubble types

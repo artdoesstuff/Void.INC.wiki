@@ -72,4 +72,4 @@ You’ll spend Bubbles often — wisely investing in upgrades early will massive
 ---
 
 > For more details on related systems, check out:  
-> 📄 [[Buffs]] | 🎯 [[Achievements]] | 🛠️ [[Upgrades]] | 👆 [[Clicking]]
+> 🧪 [[Buffs]] | 🏆 [[Achievements]] | 🛠️ [[Upgrades]] | 👆 [[Clicking]]

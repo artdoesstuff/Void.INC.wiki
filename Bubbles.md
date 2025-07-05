@@ -13,7 +13,7 @@ Bubbles are primarily generated in two ways:
 - **Manual Clicking** – Clicking the Soap Bar manually generates a small burst of Bubbles.
 - **Passive Production** – Bubbles are produced automatically over time based on your upgrades and buffs.
 
-> Some buffs and upgrades may also spawn additional bubbles on-screen that you can click for bonuses.
+> Some buffs may also spawn additional bubbles on-screen that you can click for bonuses.
 
 ---
 

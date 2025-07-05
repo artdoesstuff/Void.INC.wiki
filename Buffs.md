@@ -12,7 +12,7 @@ Additive Buffs are Buffs that directly add onto your [[Bubbles]].
 Multiplicate Buffs are Buffs that multiply your current [Bubbles per Second](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second) or BPS.
 
 ### Event Buffs
-Event Buffs are Buffs that are usually triggered by another Buff, they can either add onto your [[Bubbles]] or multiply your current [Bubbles per Second](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second) along with doing other stuff special to that Buff.
+Event Buffs are Buffs that are usually triggered by another Buff, they can either add onto your [[Bubbles]] or multiply your current [Bubbles per Second](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second), along with doing other stuff special to that Buff.
 
 ### Special Buffs
 Special Buffs are... well, special! These only appear during a specific moment, an example of a Special Buff would be the [Weather Cycle](#weather-cycle).

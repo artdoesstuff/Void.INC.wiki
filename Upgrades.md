@@ -73,7 +73,7 @@ These upgrades are purchased manually once you meet their unlock conditions. Som
 
 ## 🔗 Related Pages
 
-- 📦 [[Items]] – See which items are affected by upgrades  
+- 🧼 [[Items]] – See which items are affected by upgrades  
 - 🧱 [[Milestones]] – Progress requirements for many upgrades  
 - 🧪 [[Buffs]] – Temporary boosts that multiply upgrade effects  
 - 🫧 [[Bubbles]] – Understand how BPS scales and multiplies

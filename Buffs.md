@@ -1,106 +1,153 @@
-## Types of Buffs
-As of **[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**, Bubble Incremental has 4 types of Buffs, and these are:
-* [Additive](#additive-buffs)
-* [Multiplicative](#multiplicative-buffs)
-* [Event](#event-buffs)
-* And [Special](#special-buffs)
+## 🧪 Types of Buffs
 
-### Additive Buffs
-Additive Buffs are Buffs that directly add onto your [[Bubbles]].
+As of **[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**, *Bubble Incremental* includes four main types of Buffs:
 
-### Multiplicative Buffs
-Multiplicate Buffs are Buffs that multiply your current [Bubbles per Second](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second) or BPS.
+- [🟦 Additive](#additive-buffs)
+- [🟨 Multiplicative](#multiplicative-buffs)
+- [🎉 Event](#event-buffs)
+- [⭐ Special](#special-buffs)
 
-### Event Buffs
-Event Buffs are Buffs that are usually triggered by another Buff, they can either add onto your [[Bubbles]] or multiply your current [Bubbles per Second](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second), along with doing other stuff special to that Buff.
+> ⚠️ Some Buffs may also function as **Debuffs** depending on their effect.
 
-### Special Buffs
-Special Buffs are... well, special! These only appear during a specific moment, an example of a Special Buff would be the [Weather Cycle](#weather-cycle).
+---
 
-* _Do note that some "Buffs" can also be "Debuffs"_
+### 🟦 Additive Buffs
+Additive Buffs directly add a flat number of bubbles to your [[Bubbles]] total, rather than modifying your BPS or click production.
 
-## Bubble Buffs
-So, now that you know the existing Buff Types, here's the list of the currently existing Buffs, starting with Bubbles:
+---
 
-### Bubble
-Buff Type: Multiplicative<br>
-Effect: x2 Multiplier<br>
-Duration: 30 Seconds<br>
-Rarity: 60%
+### 🟨 Multiplicative Buffs
+Multiplicative Buffs increase your **[Bubbles per Second (BPS)](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second)** by a percentage or multiplier for a set duration.
 
-### Golden Bubble
-Buff Type: Multiplicative<br>
-Effect: x4 Multiplier<br>
-Duration: 20 Seconds<br>
-Rarity: 22%
+---
 
-### Golden Bubble
-Buff Type: Additive<br>
-Effect: 10^log10(Bubbles - 2) * (1 to 4) Bubbles added<br>
-Duration: Instant<br>
-Rarity: 8.0%
+### 🎉 Event Buffs
+These are triggered by other buffs and often combine effects (both additive and multiplicative). They can also spawn bonus bubbles or unique visuals during their active period.
 
-### Bubble Chaos
-Buff Type: Event<br>
-Effect: x0.6 Multiplier; Spawns Additive Bubbles across your screen<br>
-Duration: 14 Seconds<br>
-Rarity: 1.0%
+---
 
-### Bubble Frenzy
-Buff Type: Event<br>
-Effect: x1.5 Multiplier; Spawns Additive Bubbles across your screen<br>
-Duration: 20 Seconds<br>
-Rarity: 5.0%
+### ⭐ Special Buffs
+Special Buffs appear only during specific conditions or timed events. Some of these may influence the entire game environment (e.g., weather), and may also act as debuffs.
 
-### Bubble Mayhem
-Buff Type: Event<br>
-Effect: x0.9 Multiplier; Spawns Additive Bubbles across your screen<br>
-Duration: 20 Seconds<br>
-Rarity: 2.0%
+---
 
-### Shooting Bubble Star
-Buff Type: Event<br>
-Effect: x5 Multiplier; Spawns an Additive Shooting Bubble Star that goes across your screen in an arc<br>
-Duration: 10 Seconds<br>
-Rarity: 2.0%
+## 🫧 Bubble Buffs
 
-## Weather Cycle
-Moving on, there also is a Weather System which cycles through 4 different Weathers throughout your playthrough.
+Below is a list of current in-game buffs that originate from **bubble interactions**:
 
-### Bubbly Rain
-Buff Type: Special<br>
-Effect: x1.2 Multiplier<br>
-Duration: 60-120 Seconds
+---
 
-### Soapy Shower
-Buff Type: Special<br>
-Effect: x1.1 Multiplier<br>
-Duration: 60-120 Seconds
+### 🫧 Bubble  
+**Buff Type**: Multiplicative  
+**Effect**: ×2 Multiplier  
+**Duration**: 30 seconds  
+**Rarity**: 60%
 
-### Clear Skies
-Buff Type: Special<br>
-Effect: Default<br>
-Duration: 60-120 Seconds
+---
 
-### Foamy Fog
-Buff Type: Special<br>
-Effect: x0.9 Multiplier; Buffs take twice as long to spawn<br>
-Duration: 60-120 Seconds
+### ✨ Golden Bubble (Multiplicative)  
+**Buff Type**: Multiplicative  
+**Effect**: ×4 Multiplier  
+**Duration**: 20 seconds  
+**Rarity**: 22%
 
-## Other Buffs
-These are Buffs that occur randomly throughout your playthrough, or rather, occur unpredictably
+---
 
-### Bubble Tax
-Buff Type: Special<br>
-Effect: All costs are raised by 25%<br>
-Duration: 100 Seconds
+### ✨ Golden Bubble (Additive)  
+**Buff Type**: Additive  
+**Effect**: `10^log10(Bubbles - 2) × (1–4)` Bubbles added  
+**Duration**: Instant  
+**Rarity**: 8.0%
 
-### Bubble Sale
-Buff Type: Special<br>
-Effect: All costs are decreased by 10%<br>
-Duration: 20 Seconds
+---
 
-### Buff Spawn Rate (Debuff)
-Buff Type: Special<br>
-Effect: Buffs take twice as long to spawn<br>
-Duration: 120 Seconds
+### 🔥 Bubble Chaos  
+**Buff Type**: Event  
+**Effect**: ×0.6 Multiplier; spawns additive bubbles rapidly  
+**Duration**: 14 seconds  
+**Rarity**: 1.0%
+
+---
+
+### ⚡ Bubble Frenzy  
+**Buff Type**: Event  
+**Effect**: ×1.5 Multiplier; spawns additive bubbles  
+**Duration**: 20 seconds  
+**Rarity**: 5.0%
+
+---
+
+### 💥 Bubble Mayhem  
+**Buff Type**: Event  
+**Effect**: ×0.9 Multiplier; spawns additive bubbles  
+**Duration**: 20 seconds  
+**Rarity**: 2.0%
+
+---
+
+### 🌠 Shooting Bubble Star  
+**Buff Type**: Event  
+**Effect**: ×5 Multiplier; spawns a Shooting Bubble Star that arcs across the screen  
+**Duration**: 10 seconds  
+**Rarity**: 2.0%
+
+---
+
+## 🌦️ Weather Cycle Buffs
+
+The Weather System cycles through four different weather conditions, each applying a global buff effect for a limited time:
+
+---
+
+### 🌧️ Bubbly Rain  
+**Buff Type**: Special  
+**Effect**: ×1.2 Multiplier  
+**Duration**: 60–120 seconds
+
+---
+
+### 🚿 Soapy Shower  
+**Buff Type**: Special  
+**Effect**: ×1.1 Multiplier  
+**Duration**: 60–120 seconds
+
+---
+
+### 🌤️ Clear Skies  
+**Buff Type**: Special  
+**Effect**: Default (no buff/debuff)  
+**Duration**: 60–120 seconds
+
+---
+
+### 🌫️ Foamy Fog  
+**Buff Type**: Special  
+**Effect**: ×0.9 Multiplier; buffs take twice as long to spawn  
+**Duration**: 60–120 seconds
+
+---
+
+## 🎲 Other Buffs & Debuffs
+
+These occur randomly or under special conditions during gameplay:
+
+---
+
+### 💸 Bubble Tax  
+**Buff Type**: Special  
+**Effect**: All costs increase by 25%  
+**Duration**: 100 seconds
+
+---
+
+### 🏷️ Bubble Sale  
+**Buff Type**: Special  
+**Effect**: All costs decrease by 10%  
+**Duration**: 20 seconds
+
+---
+
+### 💤 Buff Spawn Rate (Debuff)  
+**Buff Type**: Special  
+**Effect**: Buffs take twice as long to spawn  
+**Duration**: 120 seconds

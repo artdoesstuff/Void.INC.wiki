@@ -1,5 +1,7 @@
 # 🛠️ Upgrades
 
+*This page is accurate as of [v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta).*
+
 Upgrades enhance your production in *Bubble Incremental* by applying global multipliers or doubling item outputs. This page focuses on **non-item milestone upgrades**, unlocked as you progress.
 
 ---

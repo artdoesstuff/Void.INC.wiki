@@ -65,7 +65,7 @@ These upgrades are purchased manually once you meet their unlock conditions. Som
 
 - 🔵 **Global Multiplier**: Adds a percentage bonus to all BPS.
 - 🧼 **Item-Specific Bonus**: Doubles production for a particular item.
-> 🌱 **Thematic Progression**: Some upgrades (e.g. Seasonal Bubbles) follow visual or lore themes. (Releasething)
+> 🌱 **Thematic Progression**: Some upgrades (e.g. Seasonal Bubbles) follow visual or lore themes. (Release thing)
 
 ---
 

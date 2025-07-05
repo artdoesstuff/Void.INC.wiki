@@ -1,5 +1,3 @@
----
-
-🫧 [**Bubble Incremental**](https://github.com/artisdoingstuff/Bubble-Incremental)  
+🫧 [**Bubble Incremental**](https://github.com/artisdoingstuff/Bubble-Incremental) Wiki
 📄 Solo project by **Scott**  
 📦 Updated for [v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)

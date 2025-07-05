@@ -2,10 +2,10 @@
 
 As of **[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**, *Bubble Incremental* includes four main types of Buffs:
 
-- [🟦 Additive](#additive-buffs)
-- [🟨 Multiplicative](#multiplicative-buffs)
-- [🎉 Event](#event-buffs)
-- [⭐ Special](#special-buffs)
+- [🟦 Additive](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Buffs#-additive-buffs)
+- [🟨 Multiplicative](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Buffs#-multiplicative-buffs)
+- [🎉 Event](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Buffs#-event-buffs)
+- [⭐ Special](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Buffs#-special-buffs)
 
 > ⚠️ Some Buffs may also function as **Debuffs** depending on their effect.
 

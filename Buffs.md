@@ -17,7 +17,7 @@ Additive Buffs directly add a flat number of bubbles to your [[Bubbles]] total, 
 ---
 
 ### 🟨 Multiplicative Buffs
-Multiplicative Buffs increase your **[Bubbles per Second (BPS)](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#bubbles-per-second)** by a percentage or multiplier for a set duration.
+Multiplicative Buffs increase your **[Bubbles per Second (BPS)](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#%EF%B8%8F-bubbles-per-second)** by a percentage or multiplier for a set duration.
 
 ---
 

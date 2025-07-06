@@ -3,6 +3,7 @@
 Clicking is one of the core mechanics of **Bubble Incremental**, allowing you to generate Bubbles manually with increasing effectiveness.
 
 As of **[v1.3.0-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.0-beta)**, clicks benefit from **multipliers**, **combo bonuses**, and **critical hits**.
+
 ---
 
 ## 💬 How Clicking Works

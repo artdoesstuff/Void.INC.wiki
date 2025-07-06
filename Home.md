@@ -2,7 +2,7 @@
 
 Your official guide to everything in **Bubble Incremental** — from upgrades and buffs to hidden achievements and game mechanics.
 
-📌 Currently updated for: **[v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)**  
+📌 Currently updated for: **[v1.3.0-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.0-beta)**  
 _Last updated: July 2025_
 
 ---

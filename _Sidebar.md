@@ -1,7 +1,7 @@
 # 🫧 Bubble Incremental Wiki
 
 - 🏠 [[Home]]
-- 📘 [v1.2.5-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.2.5-beta)
+- 📘 [v1.3.0-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.0-beta)
 
 ## 📚 Game Guide
 - 🫧 [[Bubbles]]

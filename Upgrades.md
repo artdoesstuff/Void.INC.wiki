@@ -1,6 +1,6 @@
 # 🛠️ Upgrades
 
-*This page is accurate as of [v1.3.0-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.0-beta).*
+*This page is accurate as of [v1.3.1-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.1-beta).*
 
 Upgrades enhance your production in *Bubble Incremental* by applying global multipliers or doubling item outputs. This page focuses on **non-item milestone upgrades**, unlocked as you progress.
 
@@ -60,7 +60,48 @@ These upgrades are purchased manually once you meet their unlock conditions. Som
 | Fragmented Bubble          | 10,000,000     | 8,500,000        | +3% Global Production            |
 | More Toothpaste!           | 12,000,000     | 10,000,000       | ×2 Production from Toothpaste    |
 | Blue Soap Bar              | 14,000,000     | 12,000,000       | ×2 Production from Soap          |
-
+| Ionized Bubble             | 17,500,000       | 15,000,000     | +3% Global Production            |
+| Nuclear Bubble             | 25,000,000       | 20,000,000     | +3% Global Production            |
+| Atomic Bubble              | 30,000,000       | 25,000,000     | +3% Global Production            |
+| Atomized Bubble            | 30,000,000       | 25,000,000     | +3% Global Production            |
+| Large Loofah               | 32,500,000       | 27,500,000     | ×2 Production from Loofah        |
+| Dark Matter Bubble         | 35,000,000       | 30,000,000     | +3% Global Production            |
+| Graviton Bubble            | 40,000,000       | 35,000,000     | +3% Global Production            |
+| Quantum Foam               | 50,000,000       | 40,000,000     | +3% Global Production            |
+| Neutrino Bubble            | 60,000,000       | 50,000,000     | +3% Global Production            |
+| Void Bubble                | 70,000,000       | 60,000,000     | +3% Global Production            |
+| Nebula Bubble              | 85,000,000       | 70,000,000     | +4% Global Production            |
+| Supernova Bubble           | 100,000,000      | 85,000,000     | +4% Global Production            |
+| Galaxy Soap                | 120,000,000      | 100,000,000    | ×2 Production from Soap          |
+| Cosmic Bubble              | 140,000,000      | 120,000,000    | +4% Global Production            |
+| Singularity Sud            | 160,000,000      | 140,000,000    | ×2 Production from 3 sources     |
+| Bubbleverse Rift           | 200,000,000      | 160,000,000    | +10% Global Production           |
+| Timeless Bubble            | 250,000,000      | 200,000,000    | +5% Global Production            |
+| Chronofoam                 | 300,000,000      | 250,000,000    | +3% Global Production            |
+| Infinity Bubble            | 350,000,000      | 300,000,000    | +10% Global Production           |
+| Hyperclean Bubble          | 400,000,000      | 350,000,000    | +3% Global Production            |
+| Beyond Clean               | 500,000,000      | 400,000,000    | ×2 Production from 2 items       |
+| Ultrafoam Reactor          | 600,000,000      | 500,000,000    | +3% Global Production            |
+| Transcendent Bubble        | 750,000,000      | 600,000,000    | +5% Global Production            |
+| True Soap                  | 1,000,000,000    | 750,000,000    | ×2.5 Production from Soap        |
+| Pressure Bubble            | 1,050,000,000    | 900,000,000    | +3% Global Production            |
+| Ultrasoap Bubble           | 1,200,000,000    | 1,050,000,000  | +5% Global Production            |
+| Bubbledrift                | 1,400,000,000    | 1,200,000,000  | +4% Global Production            |
+| Steam Bubble               | 1,600,000,000    | 1,400,000,000  | +3% Global Production            |
+| Skyfoam Capsule            | 1,800,000,000    | 1,600,000,000  | +3% Global Production            |
+| Duck of Dawn               | 2,100,000,000    | 1,800,000,000  | +5% Global Production            |
+| Echoing Bubble             | 2,400,000,000    | 2,100,000,000  | +11% Global Production           |
+| Solar Bubble               | 2,750,000,000    | 2,400,000,000  | +4% Global Production            |
+| Crystal Bubble             | 3,100,000,000    | 2,750,000,000  | +3% Global Production            |
+| Supercleanser              | 3,500,000,000    | 3,100,000,000  | +5% Global Production            |
+| Dreamweaver Bubble         | 3,900,000,000    | 3,500,000,000  | +3% Global Production            |
+| Bubble Collider            | 4,400,000,000    | 3,900,000,000  | +5% Global Production            |
+| Polished Bubble            | 4,900,000,000    | 4,400,000,000  | +3% Global Production            |
+| Sudburst                   | 5,500,000,000    | 4,900,000,000  | +3% Global Production            |
+| Nebulized Bubble           | 6,100,000,000    | 5,500,000,000  | +3% Global Production            |
+| Liquid Spectrum            | 8,300,000,000    | 7,500,000,000  | ×2 Production from 2 sources     |
+| Bubble Synthesizer         | 9,200,000,000    | 8,300,000,000  | +10% Global Production           |
+| Omnibubble                 | 10,000,000,000   | 9,200,000,000  | ×1.2 Production from Legacy Items|
 ---
 
 ## 🧪 Upgrade Types

@@ -1,6 +1,6 @@
 # 🧱 Milestones
 
-*This page is accurate as of [v1.3.0-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.0-beta).*
+*This page is accurate as of [v1.3.1-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.1-beta).*
 
 Milestones are **powerful item-specific upgrades** that you can purchase once you meet the required ownership threshold. Each milestone provides a **×1.8 multiplier** to the production of its associated item, and the effects **stack multiplicatively** — resulting in substantial growth.
 

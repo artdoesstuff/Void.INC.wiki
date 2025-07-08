@@ -1,6 +1,6 @@
 # 🏆 Achievements
 
-*This page is accurate as of [v1.3.0-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.0-beta).*
+*This page is accurate as of [v1.3.1-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.1-beta).*
 
 Achievements in Bubble Incremental are **passive unlocks** that reward you for various forms of progression, such as producing bubbles, buying upgrades, triggering buffs, and more. They are automatically tracked and unlocked — no purchase required.
 

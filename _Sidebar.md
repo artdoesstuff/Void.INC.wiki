@@ -9,6 +9,7 @@
 - 🧪 [[Buffs]]
 - 🧼 [[Items]]
 - 🛠️ [[Upgrades]]
+- 🛒 [[Marketplace]]
 - 🧱 [[Milestones]]
 - 🏆 [[Achievements]]
 

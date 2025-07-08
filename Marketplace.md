@@ -1,5 +1,7 @@
 # 🛒 Marketplace
 
+*This page is accurate as of [v1.3.1-Beta](https://github.com/artisdoingstuff/Bubble-Incremental/releases/tag/v1.3.1-beta).*
+
 The **Marketplace** is a feature that allows players to purchase powerful temporary boosts and utilities using bubbles. Unlike permanent upgrades, marketplace items expire after a set duration and often come with limited stock or cooldowns.
 
 ---
@@ -9,7 +11,7 @@ The **Marketplace** is a feature that allows players to purchase powerful tempor
 - **Each item has limited stock** that may **restock automatically** or be **manually refilled**.
 - Items may have a **cooldown** before they can be used again.
 - Some effects are **instant**, while others last for a specific duration.
-- Certain items have **dynamic pricing** that scales with your BPS (Bubbles Per Second).
+- Certain items have **dynamic pricing** that scales with your BPS ([Bubbles Per Second](https://github.com/artisdoingstuff/Bubble-Incremental/wiki/Bubbles#%EF%B8%8F-bubbles-per-second)).
 
 ---
 

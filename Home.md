@@ -17,6 +17,7 @@ _Last updated: July 2025_
 - [[Buffs]] – Buff types and temporary bonuses
 - [[Items]] - Items to boost your production
 - [[Upgrades]] – Milestones, multiplicative, and special upgrades
+- [[Marketplace]] - Purchase limited-use powerups and rare effects with bubbles
 
 ### 🏆 Goals & Rewards
 - [[Achievements]] – All unlockable achievements and progress
